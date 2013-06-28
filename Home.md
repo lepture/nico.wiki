@@ -1,49 +1,49 @@
-# Sites
+Thanks for everyone who uses nico and likes nico.
 
-Here is a list of sites that are powered by nico. Thanks for everyone who likes it.
+## Sites
 
-If you are using nico, please add your site here.
+Here is a list of sites that are powered by nico. If you are using nico, please add your site here.
 
-## Nico
+### Nico
 
 > Nico's documentation is powered by nico.
 
 - Source: https://github.com/lepture/nico
 - Site: http://lab.lepture.com/nico/
 
-## Arale
+### Arale
 
 > Arale is abusing nico. It is not on the normal way.
 
 - Site: http://aralejs.org
 
-## Alice
+### Alice
 
 > Alice is the same with Arale.
 
 - Site: http://aliceui.org
 
-## Hackabit
+### Hackabit
 
 - Source: https://github.com/kavinyao/hackab.it
 - Site: http://hackab.it
 - Theme: https://github.com/kavinyao/nico-minimalist
 
-## Ethan's Blog
+### Ethan's Blog
 
 - Source: https://github.com/wsvn53/imethan.com
 - Site: https://imethan.com/
 
-## 不要变笨
+### 不要变笨
 
 > Moved from liquidluck to nico.
 
 - Site: http://chuo.me/
 
-## BinbinLiao's Blog
+### BinbinLiao's Blog
 
 - Site: http://binbinliao.com/
 
-## Hsinglin's blog
+### Hsinglin's blog
 
 - Site: http://www.hsinglin.com/
