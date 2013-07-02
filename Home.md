@@ -49,6 +49,8 @@ http://chuo.me/
 
 http://binbinliao.com/
 
+- Theme: https://github.com/steel1990/SN
+
 ### Hsinglin's blog
 
 http://www.hsinglin.com/
