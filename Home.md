@@ -59,5 +59,5 @@ http://www.hsinglin.com/
 
 http://www.zhanxin.info
 
-### vilabels
-http://www.vilables.com/
+### vilabels's blog
+http://vilabels.com/
