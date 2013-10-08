@@ -61,3 +61,7 @@ http://www.zhanxin.info
 
 ### vilabels's blog
 http://vilabels.com/
+
+### 闲耘™.博客
+
+http://blog.hotoo.me/
