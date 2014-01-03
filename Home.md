@@ -53,7 +53,7 @@ http://binbinliao.com/
 
 ### Hsinglin's blog
 
-http://www.hsinglin.com/
+http://blog.hsinglin.com/
 
 ### 掌心
 
