@@ -65,3 +65,7 @@ http://vilabels.com/
 ### 闲耘™.博客
 
 http://blog.hotoo.me/
+
+### 崮生 blog
+
+http://www.shenzilong.cn/
